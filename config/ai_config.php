@@ -1,6 +1,6 @@
 <?php
 // Gemini API Configuration
-define('GEMINI_API_KEY', 'AIzaSyCZr1Q-rnPXyrzId_Z7moecSbm1XjIKuhA');
+define('GEMINI_API_KEY', 'YOUR_GEMINI_API_KEY_HERE');
 define('GEMINI_MODEL', 'gemini-2.5-flash');
 
 /**
